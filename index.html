@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta charset="utf-8">
+  <title>Как работает банк — SEHRIYO · 5 класс</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="icon" href="assets/sehriyo/logos/logo-original.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar gut">
+    <div class="brand">
+      <img class="brand-logo brand-logo--light" src="assets/sehriyo/logos/logo-wordmark-blue.png" alt="SEHRIYO">
+      <img class="brand-logo brand-logo--dark" src="assets/sehriyo/logos/logo-wordmark-white.png" alt="SEHRIYO">
+    </div>
+    <nav class="sections" id="sections" aria-label="Разделы урока"></nav>
+    <div class="tools">
+      <button class="icon-btn" id="themeBtn" title="Светлая или тёмная тема" aria-label="Светлая или тёмная тема">◐</button>
+      <button class="icon-btn" id="fsBtn" title="Во весь экран (F)" aria-label="Во весь экран">⛶</button>
+    </div>
+  </header>
+
+  <main class="stage gut" id="stage">
+
+    <!-- 1. Title -->
+    <section class="slide" data-sec="start">
+      <div class="inner hero">
+        <div>
+          <p class="eyebrow">Финансовая грамотность · 5 класс</p>
+          <h1>Как работает банк</h1>
+          <p class="lead">Где хранить деньги, как появились первые купюры, как взять деньги в долг и почему за это платят проценты.</p>
+          <ol class="plan" id="plan"></ol>
+        </div>
+        <div class="hero-art">
+          <svg id="rosette" viewBox="0 0 400 400" role="img" aria-label="Узор как на банкноте, в центре знак процента"></svg>
+          <img class="hero-mascot" src="assets/sehriyo/mascots/mascot-original.png" alt="Маскот SEHRIYO">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Pillow vs bank -->
+    <section class="slide" data-sec="bank">
+      <div class="inner">
+        <p class="eyebrow">Что такое банк</p>
+        <h2>Камила копит на велосипед за 2 000 000 сум. Где ей хранить деньги?</h2>
+        <div class="versus">
+          <div class="vs">
+            <h3>Дома под подушкой</h3>
+            <ul class="pm">
+              <li class="m">Деньги можно потерять</li>
+              <li class="m">Их могут украсть</li>
+              <li class="m">Легко потратить на мелочи</li>
+              <li class="m">Сумма не растёт: 2 000 000 сум так и останутся 2 000 000 сум</li>
+            </ul>
+          </div>
+          <div class="vs good">
+            <h3>В банке</h3>
+            <ul class="pm">
+              <li class="p">Деньги под надёжной охраной</li>
+              <li class="p">Случайно не потратишь</li>
+              <li class="p">Банк ещё и доплатит: это называется <b>процент</b></li>
+              <li class="p">Можно платить картой и переводить деньги</li>
+            </ul>
+          </div>
+        </div>
+        <p class="def"><b>Банк</b> — это организация, которая хранит деньги людей, даёт деньги в долг и помогает платить и переводить деньги.</p>
+      </div>
+    </section>
+
+    <!-- 3. How a bank earns -->
+    <section class="slide" data-sec="bank">
+      <div class="inner">
+        <p class="eyebrow">Как банк зарабатывает</p>
+        <h2>Банк — посредник: у одних людей берёт деньги на время, другим даёт на время</h2>
+        <div class="flow" aria-label="Схема: вкладчики приносят деньги в банк, банк даёт их в долг заёмщикам">
+          <div class="node" style="--c:var(--dep)"><span class="who">Вкладчики</span><span class="what">кладут деньги на вклад</span></div>
+          <div class="arrows">
+            <div class="arr r" style="--c:var(--dep);color:var(--dep)"><span>деньги</span><i class="ln"></i></div>
+            <div class="arr l" style="color:var(--dep)"><i class="ln"></i><span>+10% в год</span></div>
+          </div>
+          <div class="node bk"><span class="who">Банк</span><span class="what">разница — его заработок</span></div>
+          <div class="arrows">
+            <div class="arr r" style="color:var(--cred)"><span>деньги в долг</span><i class="ln"></i></div>
+            <div class="arr l" style="color:var(--cred)"><i class="ln"></i><span>+20% в год</span></div>
+          </div>
+          <div class="node" style="--c:var(--cred)"><span class="who">Заёмщики</span><span class="what">берут деньги в кредит</span></div>
+        </div>
+        <div class="receipts">
+          <div class="receipt" style="--rc:var(--dep)">
+            <div class="rc-h"><span>Вкладчик</span><span>1 год</span></div>
+            <div class="rc-row"><span>Положил</span><span class="v">1 000 000</span></div>
+            <div class="rc-row plus"><span>Банк доплатил 10%</span><span class="v">+100 000</span></div>
+            <div class="rc-row total"><span>Забрал</span><span class="v">1 100 000</span></div>
+          </div>
+          <div class="receipt" style="--rc:var(--cred)">
+            <div class="rc-h"><span>Заёмщик</span><span>1 год</span></div>
+            <div class="rc-row"><span>Взял в долг</span><span class="v">1 000 000</span></div>
+            <div class="rc-row minus"><span>Проценты 20%</span><span class="v">+200 000</span></div>
+            <div class="rc-row total"><span>Вернул</span><span class="v">1 200 000</span></div>
+          </div>
+          <div class="receipt" style="--rc:var(--bank)">
+            <div class="rc-h"><span>Банк</span><span>1 год</span></div>
+            <div class="rc-row plus"><span>Получил от заёмщика</span><span class="v">+200 000</span></div>
+            <div class="rc-row minus"><span>Отдал вкладчику</span><span class="v">−100 000</span></div>
+            <div class="rc-row total"><span>Заработал</span><span class="v">100 000</span></div>
+          </div>
+        </div>
+        <p class="note" style="margin-top:1.1em">Суммы в сумах. Проценты взяты круглые, чтобы легко считать. В жизни каждый банк сам назначает свои проценты. Банк всегда держит часть денег в запасе, чтобы вкладчик мог забрать свои.</p>
+      </div>
+    </section>
+
+    <!-- 4. Bank services -->
+    <section class="slide" data-sec="bank">
+      <div class="inner">
+        <p class="eyebrow">Что умеет банк</p>
+        <h2>Шесть главных дел банка</h2>
+        <div class="cards">
+          <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V7M15.5 12H17"/></svg></span><h4>Хранит деньги на счёте</h4><p>Счёт — это твоё место в банке. Там записано, сколько у тебя денег.</p></div>
+          <div class="card" style="--c:var(--dep)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/><path d="M19 5 5 19"/></svg></span><h4>Принимает вклады</h4><p>Ты отдаёшь банку деньги на время, а банк доплачивает тебе процент.</p></div>
+          <div class="card" style="--c:var(--cred)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="8" r="4"/><path d="M3 15h5l3 2h5a2 2 0 0 1 0 4H8l-5-2"/></svg></span><h4>Даёт кредиты</h4><p>Даёт деньги в долг. Их нужно вернуть в срок и с процентом.</p></div>
+          <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><h4>Переводы и платежи</h4><p>Отправить деньги бабушке, оплатить свет, газ и интернет без похода в кассу.</p></div>
+          <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></span><h4>Выпускает карты</h4><p>Картой платят в магазине и в интернете, а в банкомате снимают наличные.</p></div>
+          <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M4 4v4h4M20 20v-4h-4"/></svg></span><h4>Меняет валюту</h4><p>Меняет одни деньги на другие, например сумы на доллары перед поездкой.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cards -->
+    <section class="slide" data-sec="bank">
+      <div class="inner">
+        <p class="eyebrow">Банковская карта</p>
+        <h2>Карта — это не сами деньги, а ключ к деньгам на счёте</h2>
+        <div class="row2">
+          <div class="cardcol">
+            <div class="plastic" style="--c:var(--bank)"><span class="chipimg"></span><span class="no">•••• •••• •••• 1234</span><span class="nm">Дебетовая</span></div>
+            <p><b>Тратишь свои деньги</b> со своего счёта. Денег на счёте нет — карта не сработает.</p>
+            <p class="muted small">Как твой кошелёк: сколько положил, столько и потратишь.</p>
+          </div>
+          <div class="cardcol">
+            <div class="plastic" style="--c:var(--cred)"><span class="chipimg"></span><span class="no">•••• •••• •••• 5678</span><span class="nm">Кредитная</span></div>
+            <p><b>Тратишь деньги банка</b>, а потом возвращаешь. Вернул быстро, в беспроцентный срок — переплаты нет. Опоздал — платишь проценты.</p>
+            <p class="muted small">Как кошелёк банка, который тебе дали на время.</p>
+          </div>
+        </div>
+        <p class="warn" style="margin-top:1.2em"><b>Запомни:</b> сотрудник банка никогда не спрашивает PIN-код, три цифры с обратной стороны карты и код из СМС. Если по телефону спрашивают — это мошенник. Положи трубку и расскажи взрослым.</p>
+      </div>
+    </section>
+
+    <!-- 6. Central bank -->
+    <section class="slide" data-sec="bank">
+      <div class="inner">
+        <p class="eyebrow">Главный банк страны</p>
+        <h2>Центральный банк — как директор школы, только для всех банков</h2>
+        <div class="cards two">
+          <div class="card"><h4>Выпускает деньги</h4><p>Решает, сколько купюр и монет напечатать и выпустить в страну.</p></div>
+          <div class="card"><h4>Даёт разрешение работать</h4><p>Банк может открыться, только если получил разрешение — лицензию.</p></div>
+          <div class="card"><h4>Следит за порядком</h4><p>Проверяет, чтобы банки работали честно и по правилам.</p></div>
+          <div class="card"><h4>Влияет на проценты</h4><p>Назначает главную ставку. От неё зависят проценты по вкладам и кредитам во всех банках.</p></div>
+        </div>
+        <p class="note" style="margin-top:1.1em">Обычным людям Центральный банк кредиты не даёт и вклады не принимает: этим занимаются обычные банки. А вклады людей защищены: если банк закроется, деньги вкладчикам вернёт специальный государственный фонд.</p>
+      </div>
+    </section>
+
+    <!-- 7. First banknotes: Barter & Coins -->
+    <section class="slide" data-sec="kupury">
+      <div class="inner">
+        <p class="eyebrow">Первые купюры · Шаг 1</p>
+        <h2>От бартера и ракушек — к тяжёлым монетам</h2>
+        <div class="cards two" style="margin-bottom:1em">
+          <div class="card" style="--c:var(--sehriyo-orange)">
+            <span class="era-badge">Более 3 000 лет назад</span>
+            <h4>Бартер и ракушки каури</h4>
+            <p>Сначала денег не было вообще: люди меняли мешок зерна на кувшин или рыбу на сапоги (<b>бартер</b>). Позже выбрали редкие и лёгкие ракушки <b>каури</b>, соль и мех, которые ценились у всех.</p>
+          </div>
+          <div class="card" style="--c:var(--bank)">
+            <span class="era-badge">VII век до н. э.</span>
+            <h4>Первые металлические монеты</h4>
+            <p>В древнем царстве Лидия, а затем в городах Шёлкового пути — <b>Самарканде и Бухаре</b> — начали чеканить круглые монеты с печатью правителя.</p>
+          </div>
+        </div>
+        <p class="def"><b>Почему от монет устали:</b> в Китае ходили тяжёлые медные и железные монеты. Для крупной сделки купцу нужна была целая телега связок монет — это было тяжело, дорого и опасно из-за разбойников.</p>
+      </div>
+    </section>
+
+    <!-- 8. First banknotes: China Jiaozi -->
+    <section class="slide" data-sec="kupury">
+      <div class="inner">
+        <p class="eyebrow">Первые купюры · Шаг 2</p>
+        <h2>Китай, XI век: первые в мире бумажные деньги — цзяоцзы</h2>
+        <div class="row2 wide-left" style="align-items:center">
+          <div class="stack">
+            <div class="card" style="--c:var(--cred)">
+              <span class="era-badge">1023 год · Династия Сун</span>
+              <h4>Купеческие расписки стали государственными деньгами</h4>
+              <p>В провинции Сычуань купцы стали оставлять тяжёлые железные монеты в надёжных лавках, а взамен брали лёгкие бумажные расписки — <b>цзяоцзы</b> («обменные знаки»). Ими начали расплачиваться на рынке.</p>
+              <p style="margin-top:.4em">В <b>1023 году</b> правительство взяло выпуск цзяоцзы в свои руки: купюры печатали на прочной бумаге из коры <b>тутового дерева (шелковицы)</b> и ставили красные печати.</p>
+            </div>
+            <p class="quote-plaque">«Великий хан приказывает делать деньги из коры тутового дерева... и никто не смеет отказаться принимать их» — путешественник Марко Поло, XIII век</p>
+          </div>
+          <div class="mascot-card" style="flex-direction:column;text-align:center">
+            <img src="assets/sehriyo/mascots/mascot-reading.png" alt="Маскот SEHRIYO читает историю денег" style="height:9em">
+            <p class="muted small" style="margin:0">Первые бумажные купюры появились в Китае почти на 600 лет раньше, чем в Европе!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. First banknotes: Europe -->
+    <section class="slide" data-sec="kupury">
+      <div class="inner">
+        <p class="eyebrow">Первые купюры · Шаг 3</p>
+        <h2>Европа, 1661 год: первые европейские банкноты</h2>
+        <div class="cards two" style="margin-bottom:1em">
+          <div class="card" style="--c:var(--inst)">
+            <span class="era-badge">Проблема XVII века</span>
+            <h4>Медные плиты весом до 20 кг</h4>
+            <p>В Швеции из-за нехватки серебра чеканили огромные квадратные медные монеты-плиты. Самая крупная плита весила почти <b>20 килограммов</b> — для похода на рынок требовалась повозка!</p>
+          </div>
+          <div class="card" style="--c:var(--bank)">
+            <span class="era-badge">1661 год · Стокгольм</span>
+            <h4>Первые банкноты (Stockholms Banco)</h4>
+            <p>Шведский банк начал выдавать бумажные «кредитные талоны» с подписями и печатями. Слово <b>banknote</b> так и переводится — «банковская запись».</p>
+          </div>
+        </div>
+        <p class="def"><b>Главный секрет бумажных денег:</b> бумага сама по себе стоит дёшево, но купюра имеет ценность, потому что государство и банк гарантируют её законом.</p>
+      </div>
+    </section>
+
+    <!-- 10. First banknotes: Uzbekistan & Security -->
+    <section class="slide" data-sec="kupury">
+      <div class="inner">
+        <p class="eyebrow">Первые купюры · Шаг 4</p>
+        <h2>Первые купюры Узбекистана и как защищают настоящую банкноту</h2>
+        <div class="cards" style="margin-bottom:1em">
+          <div class="card" style="--c:var(--sehriyo-orange)">
+            <span class="era-badge">15 ноября 1993</span>
+            <h4>Сум-купоны</h4>
+            <p>Первые переходные бумажные деньги независимого Узбекистана (номиналы от 1 до 10 000), чтобы защитить внутренний рынок страны.</p>
+          </div>
+          <div class="card" style="--c:var(--inst)">
+            <span class="era-badge">1 июля 1994</span>
+            <h4>Национальный сум</h4>
+            <p>Введена национальная валюта <b>сум</b> (обмен 1 000 сум-купонов = 1 сум). Вышли первые купюры 1–100 сумов и монеты тийины.</p>
+          </div>
+          <div class="card" style="--c:var(--bank)">
+            <span class="era-badge">«Давлат белгиси»</span>
+            <h4>Современные банкноты</h4>
+            <p>Печатаются в Ташкенте на прочной <b>хлопковой бумаге</b>, которая характерно хрустит и долго не рвётся.</p>
+          </div>
+        </div>
+        <p class="def"><b>Как узнать настоящую купюру:</b> на свет внутри бумаги виден <b>водяной знак</b> и проходит <b>защитная нить</b>, на ощупь чувствуется <b>рельефная печать</b>, а краска меняет цвет при наклоне.</p>
+      </div>
+    </section>
+
+    <!-- 11. Deposit + calculator -->
+    <section class="slide" data-sec="vklad">
+      <div class="inner">
+        <p class="eyebrow">Вклад и процент</p>
+        <h2>Вклад — деньги, которые ты отдаёшь банку на время. За это банк платит процент</h2>
+        <div class="row2 wide-left">
+          <div class="stack">
+            <p class="def"><b>Процент (%)</b> — это одна сотая часть. Чтобы найти 10% от суммы, умножь её на 10 и раздели на 100. 10% от 100 000 сум — это 10 000 сум.</p>
+            <div class="cards" style="grid-template-columns:minmax(0,1fr)">
+              <div class="card"><h4>Другое название — депозит</h4><p>«Вклад» и «депозит» означают одно и то же.</p></div>
+              <div class="card"><h4>У вклада есть срок</h4><p>Например, 1 год. Если забрать деньги раньше срока, банк может не заплатить проценты.</p></div>
+            </div>
+          </div>
+          <div class="calc">
+            <div><label id="lblAmt">Сколько кладём</label><div class="seg" role="group" aria-labelledby="lblAmt">
+              <button data-amt="500000">500 000</button><button data-amt="1000000">1 000 000</button><button data-amt="2000000">2 000 000</button><button data-amt="5000000">5 000 000</button>
+            </div></div>
+            <div><label id="lblRate">Процент в год</label><div class="seg" role="group" aria-labelledby="lblRate">
+              <button data-rate="5">5%</button><button data-rate="10">10%</button><button data-rate="15">15%</button><button data-rate="20">20%</button>
+            </div></div>
+            <div class="receipt" style="--rc:var(--dep)">
+              <div class="rc-h"><span>Вклад на 1 год</span><span>сум</span></div>
+              <div class="rc-row"><span>Положили</span><span class="v" id="cAmt"></span></div>
+              <div class="rc-row"><span>Процент</span><span class="v" id="cRate"></span></div>
+              <div class="rc-row plus"><span>Банк добавит</span><span class="v" id="cAdd"></span></div>
+              <div class="rc-row total"><span>Заберём через год</span><span class="v" id="cTotal"></span></div>
+              <div class="rc-math" id="cMath"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Credit -->
+    <section class="slide" data-sec="kredit">
+      <div class="inner">
+        <p class="eyebrow">Кредит</p>
+        <h2>Кредит — это деньги банка, которые дают тебе на время</h2>
+        <p class="muted">У любого кредита три правила:</p>
+        <div class="tiles">
+          <div class="tile"><span class="big">Вернуть</span><p>Деньги не дарят. Всё, что взял, нужно отдать.</p></div>
+          <div class="tile"><span class="big">Вовремя</span><p>В договоре написано, до какого числа и сколько платить каждый месяц.</p></div>
+          <div class="tile"><span class="big">С процентом</span><p>Вернёшь больше, чем взял. Разница — это плата банку.</p></div>
+        </div>
+        <div class="row2">
+          <p class="def" style="margin:0"><b>Заёмщик</b> — тот, кто берёт кредит. <b>Переплата</b> — сколько он вернул сверх того, что взял.</p>
+          <p class="note" style="margin:0">Кредит дают только взрослым — с 18 лет. Сначала банк проверяет: есть ли у человека работа и зарплата и как он возвращал прошлые долги.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Credit math -->
+    <section class="slide" data-sec="kredit">
+      <div class="inner">
+        <p class="eyebrow">Посчитаем кредит</p>
+        <h2>Папа хочет телефон за 3 000 000 сум. Банк предлагает кредит: 12 месяцев по 290 000 сум</h2>
+        <div class="row2">
+          <div class="receipt" style="--rc:var(--cred)">
+            <div class="rc-h"><span>Кредит на телефон</span><span>сум</span></div>
+            <div class="rc-row"><span>Цена телефона</span><span class="v">3 000 000</span></div>
+            <div class="rc-row"><span>Платёж в месяц</span><span class="v">290 000</span></div>
+            <div class="rc-row"><span>Сколько месяцев</span><span class="v">12</span></div>
+            <div class="rc-row"><span>Вернёт всего: 290 000 × 12</span><span class="v">3 480 000</span></div>
+            <div class="rc-row total"><span>Переплата</span><span class="v">480 000</span></div>
+          </div>
+          <div class="stack">
+            <p class="def"><b>Переплата</b> — это цена кредита. Её не видно в платеже за месяц, она видна, только если посчитать всё вместе.</p>
+            <p class="warn"><b>Совет:</b> смотри не на то, сколько платить в месяц, а на то, сколько вернёшь всего.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Loan types -->
+    <section class="slide top" data-sec="kredit">
+      <div class="inner">
+        <p class="eyebrow">Виды кредитов</p>
+        <h2>Кредиты бывают разные: смотря на что нужны деньги</h2>
+        <div class="cards">
+          <div class="card"><h4>Потребительский</h4><p>На покупки: холодильник, телевизор, ремонт.</p><div class="chips"><span class="chip">до 5 лет</span><span class="chip">обычно без залога</span></div></div>
+          <div class="card"><h4>Автокредит</h4><p>На покупку машины.</p><div class="chips"><span class="chip">3–7 лет</span><span class="chip z">залог: эта машина</span></div></div>
+          <div class="card"><h4>Ипотека</h4><p>На квартиру или дом. Самый большой и самый долгий кредит.</p><div class="chips"><span class="chip">10–20 лет и больше</span><span class="chip z">залог: эта квартира</span></div></div>
+          <div class="card"><h4>Образовательный</h4><p>На учёбу в колледже или университете. Часто платить начинают после учёбы.</p><div class="chips"><span class="chip">на годы учёбы и после</span><span class="chip">обычно без залога</span></div></div>
+          <div class="card"><h4>Для бизнеса</h4><p>Чтобы открыть или расширить своё дело: пекарню, мастерскую, магазин.</p><div class="chips"><span class="chip">от 1 года</span><span class="chip z">залог: часто оборудование или здание</span></div></div>
+          <div class="card danger"><h4>Микрозайм</h4><p>Маленькая сумма очень быстро. Процент очень высокий: это самый дорогой долг.</p><div class="chips"><span class="chip">от недели до года</span><span class="chip">без залога</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. Installment -->
+    <section class="slide" data-sec="rass">
+      <div class="inner">
+        <p class="eyebrow">Рассрочка</p>
+        <h2>Рассрочка — вещь забираешь сразу, а платишь за неё частями</h2>
+        <p style="max-width:46em">Цену вещи делят на равные части и платят каждый месяц. Если рассрочка без переплаты, в итоге отдашь ровно столько, сколько стоит вещь. Рассрочку даёт магазин, часто вместе с банком.</p>
+        <div class="receipt" style="--rc:var(--inst);margin:1em 0 1.2em">
+          <div class="rc-h"><span>Ноутбук в рассрочку</span><span>сум</span></div>
+          <div class="months" id="months"></div>
+          <div class="sumline"><span>6 000 000 ÷ 6 месяцев = <b>1 000 000</b> в месяц</span><span>Всего: <b>6 000 000</b></span><span>Переплата: <b>0</b></span></div>
+        </div>
+        <div class="row2">
+          <p class="warn" style="margin:0"><b>Будь внимателен:</b> иногда в рассрочку вещь стоит дороже, чем если купить сразу, или берут комиссию. Сравни две цены.</p>
+          <p class="warn" style="margin:0"><b>Рассрочка — тоже долг.</b> Пропустил платёж — назначат штраф.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. Credit vs installment -->
+    <section class="slide" data-sec="rass">
+      <div class="inner">
+        <p class="eyebrow">Кредит или рассрочка</p>
+        <h2>Чем они отличаются</h2>
+        <div class="tbl-wrap">
+          <table class="cmp">
+            <thead><tr><th></th><th class="c1">Кредит</th><th class="c2">Рассрочка</th></tr></thead>
+            <tbody>
+              <tr><th>Кто даёт</th><td>Банк</td><td>Магазин, часто вместе с банком</td></tr>
+              <tr><th>Что получаешь</th><td>Деньги: можно потратить на любую покупку</td><td>Одну вещь из магазина</td></tr>
+              <tr><th>Переплата</th><td>Есть: проценты</td><td>Обычно нет: платишь цену вещи</td></tr>
+              <tr><th>Срок</th><td>От месяца до 20 лет и больше</td><td>Обычно от 3 до 24 месяцев</td></tr>
+              <tr><th>Если не платить</th><td>Штраф и плохая кредитная история</td><td>Тоже штраф и плохая кредитная история</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17. Collateral -->
+    <section class="slide" data-sec="zalog">
+      <div class="inner">
+        <p class="eyebrow">Залог</p>
+        <h2>Залог — вещь-гарантия, что долг вернут</h2>
+        <div class="row2">
+          <div class="stack">
+            <div class="story">
+              <h3>Представь</h3>
+              <p style="margin:0">Ты берёшь у друга приставку на выходные и оставляешь ему свой самокат. Вернёшь приставку — заберёшь самокат. Не вернёшь — самокат останется у друга.</p>
+            </div>
+            <p class="def" style="margin:0"><b>Залог</b> — ценная вещь, которую заёмщик обещает отдать банку, если не вернёт долг. С залогом банк не боится давать большие суммы.</p>
+          </div>
+          <div class="stack">
+            <div class="cards" style="grid-template-columns:minmax(0,1fr)">
+              <div class="card"><h4>Квартира</h4><p>При ипотеке в залоге та квартира, которую покупают.</p></div>
+              <div class="card"><h4>Машина</h4><p>При автокредите в залоге купленная машина.</p></div>
+              <div class="card"><h4>Золотое кольцо в ломбарде</h4><p>Ломбард даёт деньги, а вещь оставляешь у него, пока не вернёшь долг.</p></div>
+            </div>
+          </div>
+        </div>
+        <p class="note" style="margin-top:1.1em">Квартира и машина остаются у хозяина: в квартире живут, на машине ездят. Но продать или подарить их без разрешения банка нельзя, пока долг не вернули.</p>
+      </div>
+    </section>
+
+    <!-- 18. Collateral paths + guarantor -->
+    <section class="slide" data-sec="zalog">
+      <div class="inner">
+        <p class="eyebrow">Что бывает с залогом</p>
+        <h2>Всё зависит от того, вернули долг или нет</h2>
+        <div class="paths">
+          <div class="p-start">Взяли ипотеку<small>квартира в залоге у банка</small></div>
+          <div class="p-branches">
+            <div class="p-branch ok">
+              <div class="p-step"><b>Вернули весь долг</b></div>
+              <div class="p-step">Банк снимает залог</div>
+              <div class="p-step">Квартиру снова можно продать или подарить</div>
+            </div>
+            <div class="p-branch no">
+              <div class="p-step"><b>Перестали платить</b></div>
+              <div class="p-step">Банк продаёт квартиру и забирает свой долг</div>
+              <div class="p-step">Деньги, которые остались, отдают хозяину</div>
+            </div>
+          </div>
+        </div>
+        <p class="def"><b>Поручитель</b> — человек, который подписывает обещание банку: «Если он не заплатит, заплачу я». Банк может попросить поручителя вместо залога или вместе с ним.</p>
+      </div>
+    </section>
+
+    <!-- 19. If you don't pay -->
+    <section class="slide" data-sec="zalog">
+      <div class="inner">
+        <p class="eyebrow">Если не платить вовремя</p>
+        <h2>Что будет, если опаздывать с платежами</h2>
+        <div class="row2">
+          <ol class="steps">
+            <li style="--k:1"><span class="n">1</span><div><b>Штраф</b><span>За каждый день опоздания долг становится больше.</span></div></li>
+            <li style="--k:2"><span class="n">2</span><div><b>Плохая кредитная история</b><span>Потом банки не захотят давать кредит.</span></div></li>
+            <li style="--k:3"><span class="n">3</span><div><b>Банк забирает залог</b><span>Или требует деньги с поручителя.</span></div></li>
+            <li style="--k:4"><span class="n">4</span><div><b>Суд</b><span>Суд может обязать вернуть долг.</span></div></li>
+          </ol>
+          <div class="stack">
+            <p class="def" style="margin:0"><b>Кредитная история</b> — как дневник с оценками, только для взрослых. Там записаны все кредиты человека и то, как он их возвращал.</p>
+            <div class="diary">
+              <div class="g5"><span class="mark">5</span>Платил вовремя — банк охотно даст кредит снова</div>
+              <div class="g2"><span class="mark">2</span>Опаздывал — банк может отказать</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 20. Rules -->
+    <section class="slide" data-sec="pravila">
+      <div class="inner">
+        <p class="eyebrow">Правила</p>
+        <h2>Как брать в долг с умом</h2>
+        <ol class="rules">
+          <li><div><b>Подумай</b><span>Эта вещь нужна прямо сейчас или на неё можно накопить?</span></div></li>
+          <li><div><b>Посчитай</b><span>Хватит ли денег на платёж каждый месяц и ещё на еду, проезд и другие нужды?</span></div></li>
+          <li><div><b>Сравни</b><span>Сколько вернёшь всего, а не только сколько платить в месяц.</span></div></li>
+          <li><div><b>Прочитай договор</b><span>До конца, даже мелкий шрифт. Непонятно — спроси.</span></div></li>
+          <li><div><b>Не закрывай долг новым долгом</b><span>Если взять кредит, чтобы отдать другой кредит, долг только растёт.</span></div></li>
+        </ol>
+        <p class="note" style="margin-top:1.1em">Это работает и с друзьями: занял у одноклассника 10 000 сум — верни в тот день, когда обещал.</p>
+      </div>
+    </section>
+
+    <!-- 21. Glossary -->
+    <section class="slide top" data-sec="slovar">
+      <div class="inner">
+        <p class="eyebrow">Словарик</p>
+        <h2>Главные слова урока</h2>
+        <div class="gloss" id="gloss"></div>
+      </div>
+    </section>
+
+    <!-- 22. Summary -->
+    <section class="slide" data-sec="itog">
+      <div class="inner">
+        <p class="eyebrow">Итог урока</p>
+        <h2>Главное о банке и купюрах</h2>
+        <ul class="sum">
+          <li style="--c:var(--bank)"><span><b>Банк</b> хранит деньги, принимает вклады, даёт кредиты и делает переводы.</span></li>
+          <li style="--c:var(--inst)"><span><b>Первые купюры</b> придумали в Китае (цзяоцзы, XI век), а наш <b>сум</b> появился 1 июля 1994 года.</span></li>
+          <li style="--c:var(--dep)"><span><b>Вклад:</b> ты даёшь деньги банку, банк доплачивает тебе процент.</span></li>
+          <li style="--c:var(--cred)"><span><b>Кредит:</b> банк даёт деньги тебе, ты возвращаешь их вовремя и с процентом.</span></li>
+          <li style="--c:var(--inst)"><span><b>Рассрочка:</b> платишь за вещь частями, обычно без переплаты.</span></li>
+          <li style="--c:var(--coll)"><span><b>Залог:</b> ценная вещь-гарантия. Не вернёшь долг — банк продаст залог.</span></li>
+        </ul>
+        <div class="mascot-card" style="max-width:52em">
+          <img src="assets/sehriyo/mascots/mascot-thumbs-up.png" alt="Маскот SEHRIYO">
+          <div>
+            <h4 style="color:var(--bank)">Отличная работа!</h4>
+            <p class="muted" style="margin:0">Теперь вы знаете, как устроен банк, откуда появились бумажные деньги и как принимать разумные финансовые решения.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="navbar gut">
+    <button class="btn" id="prev" aria-label="Назад">← <span class="tx">Назад</span></button>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <span class="counter" id="counter">1 / 1</span>
+    <button class="btn primary" id="next" aria-label="Дальше"><span class="tx">Дальше</span> →</button>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
